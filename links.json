@@ -7,7 +7,8 @@
     "youtube": "icons/youtube.svg",
     "pinterest": "icons/pinterest.svg",
     "email": "icons/email.svg",
-    "star": "icons/star.svg"
+    "star": "icons/star.svg",
+    "ko-fi": "icons/ko-fi.svg"
   },
   "unoccupiedStar": {
     "icon": "star",
