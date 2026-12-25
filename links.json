@@ -80,6 +80,15 @@
       "icon": "email",
       "color": "var(--mint)",
       "target": "_self"
+    },
+    {
+      "slot": 8,
+      "title": "Ko-Fi tips",
+      "subtitle": "Support my tool upgrade goal",
+      "url": "https://ko-fi.com/sakenna/goal?g=0",
+      "icon": "ko-fi",
+      "color": "var(--sky)",
+      "target": "_blank"
     }
   ]
 }
